@@ -1,4 +1,3 @@
-#+TITLE: Augusto Coronel
 #+AUTHOR: Augusto Coronel
 #+DESCRIPTION: A description of this document
 
@@ -13,7 +12,7 @@
   </p>
   <p class="content-desc">
     <a href="mailto:aocoronelx@gmail.com">Email</a> |
-    <a href="https://aocoronel.github.io/links">Links</a> |
+    <a href="/links">Links</a> |
     <a href="https://github.com/aocoronel">Git</a> |
     <a href="/feed.xml">RSS Feed</a>
   </p>
