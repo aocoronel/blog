@@ -98,7 +98,7 @@ textarea { overflow-x: auto; }
          :section-numbers nil
          :language "en"
          :with-toc nil
-         :html-head "<link rel=\"stylesheet\" type=\"text/css\" href=\"/index.css\" />")
+         :html-head "<title>Augusto Coronel</title><link rel=\"stylesheet\" type=\"text/css\" href=\"/index.css\" />")
 
         ("rss"
          :base-directory "~/blog/"
@@ -141,6 +141,17 @@ textarea { overflow-x: auto; }
          :base-directory "~/blog/code"
          :base-extension "org"
          :publishing-directory "~/public/code"
+         :publishing-function org-html-publish-to-html
+         :recursive t
+         :with-toc nil
+         :language "en"
+         :section-numbers nil
+         :html-head "<link rel=\"stylesheet\" type=\"text/css\" href=\"/posts.css\" />")
+
+        ("games"
+         :base-directory "~/blog/games"
+         :base-extension "org"
+         :publishing-directory "~/public/games"
          :publishing-function org-html-publish-to-html
          :recursive t
          :with-toc nil

@@ -18,9 +18,9 @@ Download files:
 
 #+BEGIN_SRC sh
 mkdir drip; cd drip
-wget "https://aocoronel.github.io/games/drip/music.ogg
-wget "https://aocoronel.github.io/games/drip/slice.ogg
-wget "https://aocoronel.github.io/games/drip/drip.odin
+wget "https://aocoronel.github.io/games/drip/music.ogg"
+wget "https://aocoronel.github.io/games/drip/slice.ogg"
+wget "https://aocoronel.github.io/games/drip/drip.odin"
 #+END_SRC
 
 #+BEGIN_SRC

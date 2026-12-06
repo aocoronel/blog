@@ -109,6 +109,19 @@ Aug 5 [[file:posts/2026-08-05-im-done-with-c.html][I'm done with C]]
 </details>
 #+END_EXPORT
 
+*** Games
+
+#+BEGIN_EXPORT html
+<details>
+  <summary><a href="/games/drip">Drip</a>: three minutes long bullet hell game</summary>
+  <ul>
+    <li>Language: Odin</li>
+    <li>License: CC0</li>
+    <li><a href="/games/drip/drip.odin">Source code</a></li>
+  </ul>
+</details>
+#+END_EXPORT
+
 *** Experiments
 
 #+BEGIN_EXPORT html
