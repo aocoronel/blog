@@ -1,0 +1,37 @@
+* Drip
+
+#+HTML: <p class="content-desc"><a href="./drip.odin">Source code</a></p>
+
+This is a 3 minute long bullet hell game. It's a very simple game made for learning purposes, and is available for free.
+
+#+HTML: <div align="center">
+#+HTML:   <img src="./img.webp" alt="showcase of all Drip's bosses">
+#+HTML: </div>
+
+** Requirements
+
+- Odin compiler
+
+** Run the game
+
+Download files:
+
+#+BEGIN_SRC sh
+mkdir drip; cd drip
+wget "https://aocoronel.github.io/games/drip/music.ogg
+wget "https://aocoronel.github.io/games/drip/slice.ogg
+wget "https://aocoronel.github.io/games/drip/drip.odin
+#+END_SRC
+
+#+BEGIN_SRC
+odin run .
+#+END_SRC
+
+** Acknowledgments
+
+- Music: [[https://youtu.be/NOGORs1FWnc][Paradise Parasite]] by [[https://www.youtube.com/channel/UCPF6rg3cwhJiM8tkyI6TAIg][ENNWAY]] covered by [[https://www.youtube.com/channel/UCZ9qz238prIUhVZ2eh4gRoQ][The Marble Gamer]].
+- Slice sound by [[https://pixabay.com/users/universfield-28281460/][Universfield]].
+
+** License
+
+This project is available as public-domain under the CC0 License.
