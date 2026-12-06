@@ -158,3 +158,16 @@ Aug 5 [[file:posts/2026-08-05-im-done-with-c.html][I'm done with C]]
   </ul>
 </details>
 #+END_EXPORT
+
+*** Archived
+
+#+BEGIN_EXPORT html
+<details>
+  <summary><a href="/code/aoclibs">aoclibs</a>: Collection of C libraries from scratch</summary>
+  <ul>
+    <li>Language: C</li>
+    <li>License: MIT</li>
+    <li><a href="/code/aoclibs/aoclibs.bundle">Git Bundle</a></li>
+  </ul>
+</details>
+#+END_EXPORT
