@@ -3,7 +3,7 @@
 
 This is a proof-of-concept project that aims to give a tiny example ony how to embed executables in bash scripts.
 
-#+begin_src bash
+#+begin_src sh
 #!/bin/sh
 
 # embed-bash.sh
@@ -49,7 +49,7 @@ int main(void) {
 
 Usage:
 
-#+begin_src bash
+#+begin_src sh
 ./embed-bash.sh
 #+end_src
 

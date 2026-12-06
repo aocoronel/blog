@@ -1,0 +1,59 @@
+* rofipass
+
+#+HTML: <p class="content-desc"><a href="./rofipass">Source code</a></p>
+
+~rofipass~ is an efficient ~rofi~ script designed to complement the [[https://www.passwordstore.org/][passwordstore]].
+
+Rofi scripts in shell are very common, so what does this offer? It integrates ~pass~, ~pass-otp~ and ~pass-tomb~, and extra convenience ~zbar~ integration to copy QR Code from clipboard and add the OTP code to your password store. Works in X11 and Wayland.
+
+#+HTML: <div align="center">
+#+HTML:   <a href="https://github.com/aocoronel/elegantvagrant">
+#+HTML:     <img src="./rofipass.webp" alt="rofipass image">
+#+HTML:     <p>pass-rofi with Elegant Vagrant Theme</p>
+#+HTML:   </a>
+#+HTML: </div>
+
+** Requirements
+
+- [[https://www.passwordstore.org/][pass]]
+- [[https://github.com/davatorium/rofi][rofi]]
+- [[https://github.com/tadfisher/pass-otp][pass-otp]] (optional)
+- [[https://github.com/roddhjav/pass-tomb][pass-tomb]] (optional)
+- [[https://github.com/mchehab/zbar][zbar]] (optional)
+
+** Installation
+
+Source code is provided here: [[./rofipass]]. Just download it, make it executable and run!
+
+** Usage
+
+#+BEGIN_SRC
+Usage: rofipass [OPTIONS]
+
+Options:
+  -e <EDITOR>   Set editor
+  -f            Lift swap restrictions (tomb-only)
+  -h            Display this help message and exit
+  -l <LENGTH>   Default password length to be generated
+  -t <TERM>     Default terminal emulator (tomb-only)
+  -v            Display the current version number
+  -T <TIME>     Clearing time in seconds
+
+Example:
+  rofipass -f -l 72 -t kitty -e emacs -T 10
+  rofipass -f -l 72 -t kitty -e "st -e nvim" -T 10
+#+END_SRC
+
+~pass~ does not impose any limitations on how the files should be written, but it will always return the first line of the file as the password. ~pass-otp~, whatsoever will look for the OTP key in the very last line. Any string in between won't be used, thus can have any data.
+
+~rofipass~ also has a way to grab some data from the encrypted file. If a line starts with ~email=~ it will recognize that, and will allow to copy the email to the clipboard.
+
+You can insert a OTP key to an existing pass, by copying the OTP key or its QR code to the clipboard, and then pressing the binding (~Ctrl+t~ by default).
+
+** Notes
+
+This script has been only tested in a Linux Machine.
+
+** License
+
+This project is available as public-domain under the CC0 License.
